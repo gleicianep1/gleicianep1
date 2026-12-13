@@ -11,7 +11,7 @@ Sou formada em Redes de Telecomunicações e apaixonada por tecnologia. Meu foco
 - 🧠 **Inteligência Artificial:**
 - 🤖 **Robótica e IoT:**
 
-  ## 🛠️ Tecnologias e ferramentas que estou estudando
+## 🛠️ Tecnologias e ferramentas que estou estudando
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Huawei](https://img.shields.io/badge/Huawei-FF0000?style=for-the-badge&logo=huawei&logoColor=white)
