@@ -6,7 +6,7 @@ Sou formada em **Redes de Telecomunicações** e apaixonada por tecnologia. Meu 
 
 - 🌐 **Engenharia de Redes**
 - 🖥 **Infraestrutura de TI**
-- 🔐 **Cibersegurança:**
+- 🔐 **Cibersegurança**
 - 🐍 **Programação e Automação de Redes**
 - 🧠 **Inteligência Artificial**
 - 🤖 **Robótica e IoT**
