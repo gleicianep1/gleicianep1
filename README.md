@@ -1,4 +1,4 @@
-í# Olá, eu sou a Gleiciane! 👋
+# Olá, eu sou a Gleiciane! 👋
 
 Sou formada em Redes de Telecomunicações e apaixonada por tecnologia. Meu foco de estudos é **Engenharia de Redes**, mas gosto de explorar as diferentes áreas da tecnologia.
 
