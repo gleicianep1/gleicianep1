@@ -35,4 +35,4 @@ Fique à vontade para explorar meus repositórios e trocar ideias!
 
 Me adicione no LinkedIn e acompanhe mais da minha jornada na tecnologia! 🚀
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/gleiccianne/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleiccianne/)
