@@ -4,12 +4,12 @@ Sou formada em Redes de Telecomunicações e apaixonada por tecnologia. Meu foco
 
 ## 💡 Áreas de interesse
 
-- 🌐 **Engenharia de Redes:**
-- 🖥 **Infraestrutura de TI:**
+- 🌐 **Engenharia de Redes**
+- 🖥 **Infraestrutura de TI**
 - 🔐 **Cibersegurança:**
-- 🐍 **Programação e Automação de Redes:**
-- 🧠 **Inteligência Artificial:**
-- 🤖 **Robótica e IoT:**
+- 🐍 **Programação e Automação de Redes**
+- 🧠 **Inteligência Artificial**
+- 🤖 **Robótica e IoT**
 
 ## 🛠️ Tecnologias e ferramentas que estou estudando
 
