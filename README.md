@@ -30,3 +30,7 @@ Sou formada em **Redes de Telecomunicações** e apaixonada por tecnologia. Meu 
 Aqui compartilho meus estudos, projetos, laboratórios e experimentos, colocando conhecimentos em prática e registrando minha evolução.
 
 Fique à vontade para explorar meus repositórios e trocar ideias! 🚀
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/https://www.linkedin.com/in/gleiccianne/)
