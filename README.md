@@ -1,9 +1,6 @@
 # Olá, visitante. Eu sou a Gleiciane! 👩🏻‍💻
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake-dark.svg">
-  <img alt="Cobrinha" src="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake.svg">
-</picture>
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=EC4899&center=true&width=500&lines=Aprendendo+todos+os+dias+%F0%9F%A6%8B;Redes+na+veia+%F0%9F%96%A4;Transformando+estudo+em+pr%C3%A1tica+%E2%9C%A8)
 
 Sou formada em **Redes de Telecomunicações** e apaixonada por tecnologia. Meus estudos são com foco em **Engenharia de Redes**, mas gosto de explorar as diferentes áreas da tecnologia.
 
@@ -44,3 +41,9 @@ Fique à vontade para explorar meus repositórios e trocar ideias!
 Me adicione no LinkedIn e acompanhe mais da minha jornada na tecnologia! 🚀
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleiccianne/)
+
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake-dark.svg">
+  <img alt="Cobrinha" src="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake.svg">
+</picture>
