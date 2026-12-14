@@ -3,7 +3,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake-dark.svg">
   <img alt="Cobrinha" src="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake.svg">
 </picture>
-
 Sou formada em **Redes de Telecomunicações** e apaixonada por tecnologia. Meus estudos são com foco em **Engenharia de Redes**, mas gosto de explorar as diferentes áreas da tecnologia.
 
 ## 💡 Áreas de interesse
