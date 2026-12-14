@@ -1,4 +1,5 @@
 # Olá, visitante. Eu sou a Gleiciane! 👩🏻‍💻
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake-dark.svg">
   <img alt="Cobrinha" src="https://raw.githubusercontent.com/gleicianep1/gleicianep1/output/github-snake.svg">
